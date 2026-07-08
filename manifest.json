@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Jira Copy Ticket as Link",
+  "version": "1.0.0",
+  "description": "Press Command/Ctrl+C on a Jira ticket page or modal (with nothing selected) to copy a rich hyperlink to the ticket.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://*.atlassian.net/*"],
+      "js": ["content.js"],
+      "css": ["toast.css"],
+      "run_at": "document_idle",
+      "all_frames": true
+    }
+  ]
+}
